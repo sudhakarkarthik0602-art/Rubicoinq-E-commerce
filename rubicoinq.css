@@ -1,0 +1,717 @@
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Reset & Base Font for Navbar */
+.amz-header * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* font-family: Arial, sans-serif; */
+  /* position: fixed; */
+}
+
+.amz-header {
+  width: 100%;
+  color: #ffffff;
+}
+
+/* Hover Border Effect like Amazon */
+.nav-hover {
+  border: 1px solid transparent;
+  border-radius: 2px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+
+.nav-hover:hover {
+  border: 1px solid #ffffff;
+}
+
+/* Top Main Navbar */
+.amz-navbar {
+  background-color: #131921;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  gap: 6px;
+     overflow-x: auto;
+  scrollbar-width: none;  
+ 
+}
+
+/* Logo Styling */
+.amz-logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px 8px;
+  height: 50px;
+}
+
+.logo-text {
+  display: flex;
+  align-items: baseline;
+  line-height: 1;
+}
+
+.logo-text .brand {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+.logo-text .domain {
+  font-size: 13px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-left: 1px;
+}
+
+.smile-curve {
+  width: 56px;
+  height: 8px;
+  border-bottom: 3px solid #ff9900;
+  border-radius: 50%;
+  margin-top: -3px;
+  margin-left: 12px;
+}
+
+/* Location */
+.amz-location {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  height: 50px;
+  gap: 5px;
+}
+
+.loc-icon {
+  font-size: 16px;
+  margin-top: 8px;
+  color: #ffffff;
+}
+
+.loc-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.line-1 {
+  font-size: 12px;
+  color: #cccccc;
+  line-height: 14px;
+  white-space: nowrap;
+}
+.line-5{
+  margin-left: 20px;
+  color: #c7511f;
+  padding: 4px;
+  font-size: 17px;
+}
+
+.line-2 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 20px;
+  white-space: nowrap;
+   padding: 10px;
+}
+
+/* Search Bar */
+.amz-search {
+  display: flex;
+  flex: 1;
+  height: 40px;
+  border-radius: 4px;
+  /* overflow: hidden; */
+  margin: 0 6px;
+}
+
+.amz-search:focus-within {
+  box-shadow: 0 0 0 3px #f90;
+}
+
+.search-select {
+  background-color: #e6e6e6;
+  color: #555555;
+  border: none;
+  border-right: 1px solid #cdcdcd;
+  padding: 0 8px;
+  font-size: 12px;
+  cursor: pointer;
+  outline: none;
+  width: 55px;
+}
+
+.search-select:hover {
+  background-color: #d4d4d4;
+  color: #0f1111;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 0 10px;
+  font-size: 15px;
+  outline: none;
+  color: #0f1111;
+}
+
+.search-btn {
+  background-color: #febd69;
+  border: none;
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #131921;
+}
+
+.search-btn:hover {
+  background-color: #f3a847;
+}
+
+/* Language */
+.amz-lang {
+  display: flex;
+  align-items: center;
+  padding: 8px 8px;
+  height: 50px;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+
+/* Sub-Navbar */
+.amz-subnav {
+  background-color: #232f3e;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+.amz-subnav::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.amz-subnav a {
+  padding: 6px 9px;
+  font-size: 14px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+}
+
+.subnav-all {
+  font-weight: 700;
+
+  }
+
+                                  /* ALL CONTENET CSS HERE */
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                  .apay-header {
+  background-color: #ffffff;
+  padding: 12px 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.apay-header h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.apay-header h2 span {
+  font-weight: normal;
+  color: #555;
+}
+
+/* Main Grid Container */
+.main-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 15px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* Left Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 20px;
+}
+
+.balance-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e7e7e7;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.balance-box .amount {
+  color: #007600;
+  font-size: 16px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.sidebar-menu li {
+  margin-bottom: 15px;
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: #0f1111;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-menu a i {
+  color: #007185;
+  font-size: 18px;
+}
+
+.sidebar-menu a:hover {
+  color: #c7511f;
+}
+
+/* Right Content Cards */
+.content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category-card {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.category-card h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #0f1111;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 20px 10px;
+  text-align: center;
+}
+
+.grid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.grid-item:hover {
+  background-color: #f7fafa;
+}
+
+.grid-item i {
+  font-size: 26px;
+  color: #e47911; /* Amazon orange/gold tone */
+  background: #fff8eb;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.grid-item span {
+  font-size: 12px;
+  color: #111;
+  line-height: 1.3;
+}
+
+/* Yellow Promotional Banners */
+.promo-banners {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.banner-box {
+  background: linear-gradient(90deg, #ffdf00 0%, #f7ca00 70%, #ffffff 100%);
+  border-radius: 6px;
+  padding: 25px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.banner-box:hover {
+  transform: translateY(-2px);
+}
+
+.banner-text h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+}
+
+.banner-text p {
+  font-size: 14px;
+  color: #333;
+  margin-top: 5px;
+}
+
+.banner-icon i {
+  font-size: 40px;
+  color: #232f3e;
+}
+
+
+
+.footer-copyright {
+  background-color: #131a22;
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+  color: #dddddd;
+  line-height: 1.8;
+}.apay-header {
+  background-color: #ffffff;
+  padding: 12px 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.apay-header h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.apay-header h2 span {
+  font-weight: normal;
+  color: #555;
+}
+
+/* Main Grid Container */
+.main-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 15px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* Left Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 20px;
+}
+
+.balance-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e7e7e7;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.balance-box .amount {
+  color: #007600;
+  font-size: 16px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.sidebar-menu li {
+  margin-bottom: 15px;
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: #0f1111;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-menu a i {
+  color: #007185;
+  font-size: 18px;
+}
+
+.sidebar-menu a:hover {
+  color: #c7511f;
+}
+
+/* Right Content Cards */
+.content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category-card {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.category-card h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #0f1111;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 20px 10px;
+  text-align: center;
+}
+
+.grid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.grid-item:hover {
+  background-color: #f7fafa;
+}
+
+.grid-item i {
+  font-size: 26px;
+  color: #e47911; /* Amazon orange/gold tone */
+  background: #fff8eb;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.grid-item span {
+  font-size: 12px;
+  color: #111;
+  line-height: 1.3;
+}
+
+/* Yellow Promotional Banners */
+.promo-banners {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.banner-box {
+  background: linear-gradient(90deg, #ffdf00 0%, #f7ca00 70%, #ffffff 100%);
+  border-radius: 6px;
+  padding: 25px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.banner-box:hover {
+  transform: translateY(-2px);
+}
+
+.banner-text h2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+}
+
+.banner-text p {
+  font-size: 14px;
+  color: #333;
+  margin-top: 5px;
+}
+
+.banner-icon i {
+  font-size: 40px;
+  color: #232f3e;
+}
+                         /* ========FOTTER STYLE====== */
+
+/* Footer Styles */
+.footer {
+  margin-top: 40px;
+  background-color: #232f3e;
+  color: white;
+}
+
+.back-to-top {
+  background-color: #37475a;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.back-to-top:hover {
+  background-color: #485769;
+}
+
+.footer-links {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.footer-col a {
+  display: block;
+  color: #dddddd;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid #3a4553;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.footer-btns button {
+  background: transparent;
+  border: 1px solid #848688;
+  color: #cccccc;
+  padding: 6px 15px;
+  border-radius: 3px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.footer-copyright {
+  background-color: #131a22;
+  text-align: center;
+  padding: 20px;
+  
+  font-size: 12px;
+  color: #dddddd;
+  line-height: 1.8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
